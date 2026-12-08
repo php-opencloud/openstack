@@ -26,7 +26,7 @@ class Service extends AbstractService
     }
 
     /**
-     * @param null $id
+     * @param string|null $id
      */
     public function getImage($id = null): Image
     {
